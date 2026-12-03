@@ -3,8 +3,8 @@ const ASSETS = [
   '/igppublic/',
   '/igppublic/index.html',
   '/igppublic/irrigator_web_logo.png',
-  '/igppublic/irrigator_est_logo_128px.ico'
-  '/igppublic/irrigator_est_logo_512px.ico'
+  '/igppublic/irrigator_est_logo_128px.ico',
+  '/igppublic/irrigator_est_logo_512px.ico',
   '/igppublic/irrigator_est_logo.png'
 ];
 
