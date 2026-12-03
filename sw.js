@@ -1,7 +1,11 @@
 const CACHE_NAME = 'igp-repo';
 const ASSETS = [
-  '/',
-  '/index.html'
+  './',
+  './index.html',
+  './irrigator-est-logo-512.ico',
+  './irrigator-est-logo-128.ico',
+  './irrigator-web-logo.png',
+  './icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
