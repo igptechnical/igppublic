@@ -1,9 +1,7 @@
-const CACHE_NAME = 'my-app-v1';
+const CACHE_NAME = 'igp-repo';
 const ASSETS = [
   '/',
-  '/index.html',
-  '/style.css',
-  '/app.js'
+  '/index.html'
 ];
 
 self.addEventListener('install', (event) => {
