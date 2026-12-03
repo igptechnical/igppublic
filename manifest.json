@@ -2,6 +2,7 @@
   "name": "IGP Repository",
   "short_name": "IGPRepo",
   "start_url": "/index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#000000",
