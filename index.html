@@ -24,22 +24,39 @@
       box-sizing: border-box;
     }
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 920px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-      color: var(--text-main);
-      min-height: 100dvh;
+    html, body {
+      height: 100%;
+      height: 100dvh;
+      width: 100%;
+      overflow: hidden;
       background: linear-gradient(350deg, #bc7440 0%, #008001 55%, #002da7 100%);
     }
 
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      padding: 50px; 
+      background-color: #f4f4f5;
+    }
+
     .container {
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      
+      /* Caps the container width on large monitors and centers it */
+      max-width: 1200px; 
+      margin: 0 auto;
+      
+      overflow-y: auto;
+      overflow-x: hidden;
       background: var(--card-bg);
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 8px 10px -6px rgba(15, 23, 42, 0.03);
+      padding: 20px;
       border: 1px solid var(--border);
       border-radius: 14px;
-      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 8px 10px -6px rgba(15, 23, 42, 0.03);
-      overflow: hidden;
     }
 
     /* Header Banner & Logo Slot */
@@ -510,7 +527,7 @@
 
     .modal-body iframe.preview-pdf {
       width: 100%;
-      height: 75vh;
+      height: 90vh;
       border: none;
       border-radius: 6px;
       background: #ffffff;
@@ -655,8 +672,8 @@
 
     // Quick-filter keyword chips shown below the search bar
     const QUICK_KEYWORDS = [
-      "Cen", "Sub", "PID", "Speed", "Sleep Wake", "Digital", 
-      "RS485", "Analog", "Pot", "CCP", "HMI", "Agrico", "iLink", "Multi Purpose"
+      "Cen", "Sub", "PID", "Speed", "Sleep Wake","Pot", "Digital", 
+      "CCP", "Multi Purpose", "HMI", "iLink", "Agrico"
     ];
 
     const LOGO_URL = "";
