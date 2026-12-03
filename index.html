@@ -934,17 +934,19 @@
         const fullPath = node._meta.path || name;
 
         if (node._meta.type === "tree") {
+          const dirMatches = matchesKeywords(name, keywords) || matchesKeywords(fullPath, keywords);
           const matchedChildren = filterTreeByKeywords(node._children, keywords);
-          if (Object.keys(matchedChildren).length > 0) {
+
+          if (dirMatches) {
+            filtered[name] = {
+              _meta: node._meta,
+              _children: node._children,
+              _openOnSearch: false
+            };
+          } else if (Object.keys(matchedChildren).length > 0) {
             filtered[name] = {
               _meta: node._meta,
               _children: matchedChildren,
-              _openOnSearch: true
-            };
-          } else if (matchesKeywords(fullPath, keywords) && Object.keys(node._children).length === 0) {
-            filtered[name] = {
-              _meta: node._meta,
-              _children: {},
               _openOnSearch: true
             };
           }
@@ -1164,3 +1166,4 @@
   </script>
 </body>
 </html>
+```[cite: 1]
