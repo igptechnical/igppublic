@@ -8,12 +8,12 @@
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "/irrigator_est_logo_128px.ico",
+      "src": "/irrigator_est_logo_192.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "/irrigator_est_logo_512px.ico",
+      "src": "/irrigator_est_logo_192.png",
       "type": "image/png",
       "sizes": "512x512"
     }
