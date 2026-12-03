@@ -1,6 +1,6 @@
 {
-  "name": "My Installable App",
-  "short_name": "MyApp",
+  "name": "IGP Repository",
+  "short_name": "IGPRepo",
   "start_url": "/index.html",
   "display": "standalone",
   "background_color": "#ffffff",
