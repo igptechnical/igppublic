@@ -1,0 +1,1 @@
+F0-02 must be 1 not 2. 1 for terminal mode

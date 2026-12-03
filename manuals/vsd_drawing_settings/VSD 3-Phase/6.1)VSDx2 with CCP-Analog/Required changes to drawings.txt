@@ -1,0 +1,3 @@
+CCP (Analog) Panels do not have RS485 connection on the PLC or VSD. 
+It has an analog expansion to send reference speed. 
+CCP panel with 3 VSD's have 2 analog expansions. 
