@@ -668,6 +668,10 @@
   </div>
 
   <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js');
+    }
+    
     // 1. UPDATE THESE THREE VALUES
     const OWNER = "igptechnical";
     const REPO = "igppublic";
@@ -1166,10 +1170,6 @@
     }
 
     loadRepoTree();
-
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('/sw.js');
-    }
   </script>
 </body>
 </html>
